@@ -1,9 +1,5 @@
-# COL106 Long Assignment — SocialNet Simulator
+# Mini SocialNet Simulator
 **Author:** Avaneesh R   
-**Entry Number:** 2024MT60222 
-**Course:** COL106 — Data Structures & Algorithms <br>
-**Long Assignment 2**
-
 ---
 
 ## Overview
